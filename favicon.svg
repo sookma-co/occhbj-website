@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF3F6"/>
+      <stop offset="1" stop-color="#F7C6D6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="34" fill="url(#bg)"/>
+  <rect x="4" y="4" width="112" height="112" rx="34" fill="none" stroke="#EFC3D2" stroke-width="2"/>
+  <!-- letter B, drawn with soft round strokes -->
+  <g fill="none" stroke="#B04470" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 34 V88"/>
+    <path d="M42 34 H60 a13.5 13.5 0 0 1 0 27 H42"/>
+    <path d="M42 61 H63 a13.5 13.5 0 0 1 0 27 H42"/>
+  </g>
+  <!-- little bow -->
+  <g transform="translate(76 18) rotate(14)">
+    <path d="M14 12 C8 2 -2 4 0 12 C1 19 9 18 14 14 Z" fill="#F4B6C9" stroke="#D97A9B" stroke-width="1.6"/>
+    <path d="M14 12 C20 2 30 4 28 12 C27 19 19 18 14 14 Z" fill="#F4B6C9" stroke="#D97A9B" stroke-width="1.6"/>
+    <path d="M12.5 14 L8 26 L11 24.5 L12.8 27.5 L14 15 Z" fill="#F4B6C9" stroke="#D97A9B" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M15.5 14 L20 26 L17 24.5 L15.2 27.5 L14 15 Z" fill="#F4B6C9" stroke="#D97A9B" stroke-width="1.4" stroke-linejoin="round"/>
+    <ellipse cx="14" cy="13" rx="3" ry="3.4" fill="#E893AE" stroke="#D97A9B" stroke-width="1.4"/>
+  </g>
+  <!-- sparkle -->
+  <path d="M27 82 c.6 4.4 2.2 6 6.6 6.6 c-4.4 .6 -6 2.2 -6.6 6.6 c-.6 -4.4 -2.2 -6 -6.6 -6.6 c4.4 -.6 6 -2.2 6.6 -6.6 Z" fill="#E893AE"/>
+</svg>
